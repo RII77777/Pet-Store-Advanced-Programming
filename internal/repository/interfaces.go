@@ -3,12 +3,7 @@ package repository
 import "Pet_Store/internal/models"
 
 type PetRepository interface {
-	GetAllPets() ([]models.Pet, error)
-	GetPetsForAdoption() ([]models.Pet, error)
-	CreatePet(pet models.Pet) error
-	CreateUser(u models.User) error
-    GetUserByUsername(username string) (models.User, error)
-}
+	
 	GetAll(status string) ([]models.Pet, error)
 	GetStats() (models.Stats, error)
 	Seed() error
